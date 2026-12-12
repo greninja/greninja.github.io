@@ -5,3 +5,13 @@
 
 <!-- Font Awesome for project pages -->
 <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css" type="text/css">
+<!-- Dark mode: set theme before first paint to avoid a flash -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
