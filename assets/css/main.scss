@@ -762,3 +762,192 @@ html,
 body {
     font-family: $root-font-family !important;
 }
+
+// ---------------------------------------------------------------------------
+// Theme toggle + dark mode
+// ---------------------------------------------------------------------------
+.theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    border: 1px solid rgba(44, 62, 80, 0.2);
+    border-radius: 50%;
+    background: transparent;
+    color: $link-color;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+    transform: translateY(-1px);
+}
+
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+$dark-bg: #16181d;
+$dark-surface: #1f232a;
+$dark-text: #d4d8de;
+$dark-muted: #9aa3af;
+$dark-heading: #f1f3f5;
+$dark-link: #7cb8e0;
+$dark-link-hover: #a5d0ee;
+$dark-border: #2e333b;
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    background: $dark-bg !important;
+
+    body {
+        background: $dark-bg !important;
+        background-color: $dark-bg !important;
+        color: $dark-text;
+    }
+
+    .container,
+    .content {
+        background: $dark-bg;
+        color: $dark-text;
+    }
+
+    tbody tr:nth-child(odd) td,
+    tbody tr:nth-child(odd) th {
+        background-color: $dark-surface;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .container h2,
+    .books-page h1,
+    .books-section h2,
+    .projects-page h1,
+    .projects-page .section-heading,
+    .research-content h3 a,
+    .job-status-text,
+    body.home .home-contact-section h2 {
+        color: $dark-heading;
+    }
+
+    a,
+    .home-nav a,
+    .profile-links a,
+    .page-home,
+    .home-contact-address,
+    .thesis-venue,
+    .books-intro a,
+    .book-items a,
+    .research-links a,
+    .research-content h3 a:hover,
+    .theme-toggle {
+        color: $dark-link;
+    }
+
+    .home-nav a:hover,
+    .home-nav a:focus,
+    .profile-links a:hover,
+    .profile-links a:focus,
+    .page-home:hover,
+    .page-home:focus,
+    .book-items a:hover {
+        color: $dark-link-hover;
+    }
+
+    .home-contact-section p,
+    .books-intro,
+    .research-meta,
+    .pub-venue {
+        color: $dark-text;
+    }
+
+    .research-abstract,
+    .book-author,
+    .book-list .loading,
+    blockquote {
+        color: $dark-muted;
+    }
+
+    .home-contact-section,
+    .books-section h2,
+    hr {
+        border-color: $dark-border;
+    }
+
+    .theme-toggle {
+        border-color: $dark-border;
+    }
+
+    code,
+    pre {
+        background-color: $dark-surface;
+    }
+
+    .profile-img,
+    .research-img {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+
+    .job-status-banner {
+        background: $dark-surface;
+        border-color: $dark-border;
+        box-shadow: none;
+    }
+
+    .cta-button.primary {
+        background: $dark-heading;
+        color: $dark-bg;
+        border-color: $dark-heading;
+    }
+
+    .cta-button.primary:hover {
+        background: $dark-link-hover;
+        border-color: $dark-link-hover;
+    }
+
+    .cta-button.secondary {
+        color: $dark-heading;
+        border-color: $dark-heading;
+    }
+
+    .cta-button.secondary:hover {
+        background: $dark-heading;
+        color: $dark-bg;
+    }
+
+    .tag-research {
+        background-color: #12343d;
+        color: #a6dce8;
+        border-color: #1f5563;
+    }
+
+    .tag-engineering {
+        background-color: #183a22;
+        color: #a8dcb5;
+        border-color: #26573a;
+    }
+
+    .email-tooltip {
+        background: $dark-heading;
+        color: $dark-bg;
+    }
+
+    .email-tooltip::after {
+        border-top-color: $dark-heading;
+    }
+}
+
+@media (max-width: $large-breakpoint) {
+    .theme-toggle {
+        top: 0.6rem;
+        right: 0.6rem;
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+}
