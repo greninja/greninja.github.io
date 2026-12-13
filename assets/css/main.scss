@@ -768,8 +768,8 @@ body {
 // ---------------------------------------------------------------------------
 .theme-toggle {
     position: fixed;
-    top: 1rem;
-    right: 1rem;
+    top: 78px; // vertically level with the home nav
+    right: unquote("max(1rem, calc(50vw - 24rem))"); // right edge of the text column
     z-index: 1000;
     display: inline-flex;
     align-items: center;
