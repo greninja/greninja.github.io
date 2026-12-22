@@ -36,9 +36,9 @@ Most recently, I worked with the lovely folks at [Transformer Lab](https://githu
 
 I’d love to work at an early- or mid-stage startup or on a small research team. My ideal role would involve a mix of research and engineering. I like designing and running experiments to understand why a model or system behaves the way it does, then using what I learn to improve it.
 
-Much of my research probes how well ML defenses hold up, so AI safety comes first — especially for open-source models, where anyone can alter the weights. As these models near frontier capability in areas like cyber offense, I want to assess the risks before release and build safeguards that survive afterward.
+Much of my research is about how well defenses for ML models hold up. So AI safety is my main focus. I care most about open-source models. Once you can download a model and change its weights, which safeguards still work? Open models are getting close to frontier systems at things like cyber offense. I want to find these risks before a model is released. And I want to build safeguards that hold up after.
 
-I’m also drawn back to AI and biology. In a previous life I took a brief detour into systems biology, using ideas from formal verification to study gene regulatory networks and synthesize cell-fate determination models of C. elegans earthworm, and I’ve hoped to return to questions like those ever since. I’d love to apply my ML and systems background as today’s models reshape the life sciences.
+I’m also drawn back to AI and biology. Earlier I spent some time in systems biology. I used ideas from formal verification to study gene regulatory networks. I also built cell-fate determination models of the C. elegans worm. I’ve wanted to get back to that kind of work ever since. AI is now changing the life sciences fast. I’d like to bring my ML and systems background to that.
 
 I’m open to other areas, too. For me, a lot comes down to the day-to-day work and who I get to do it with.
 
