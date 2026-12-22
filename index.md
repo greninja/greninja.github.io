@@ -30,17 +30,15 @@ title: Home
 
 Hey, I am Shadab. I’ve spent the past few years working broadly in Trustworthy AI, both during my Master’s at UBC and through research visits at a few labs across North America and Asia. Along the way, I’ve been incredibly lucky to learn from mentors and colleagues who sharpened my thinking and shaped how I approach research and engineering.
 
-In a previous life I took a brief detour into systems biology, using ideas from formal verification to study gene regulatory networks and synthesize cell-fate determination models of C. elegans earthworm. I hope to return to similarly exciting research questions someday.
-
 Most recently, I worked with the lovely folks at [Transformer Lab](https://github.com/transformerlab/transformerlab-app), expanding their platform’s scope and polishing its UX so AI researchers can seamlessly train, evaluate, and scale models from local hardware to GPU clusters.
 
 ## What I’m looking for next
 
 I’d love to work at an early- or mid-stage startup or on a small research team. My ideal role would involve a mix of research and engineering. I like designing and running experiments to understand why a model or system behaves the way it does, then using what I learn to improve it.
 
-A lot of my research has been about how well defenses for ML models hold up, so AI safety is where my mind goes first. I’m especially curious about open-source models. Once someone can download a model and change it themselves, which safeguards can we still count on? As these models get closer to frontier performance in areas like cyber offense, I’d like to help assess those risks before release and develop safeguards that still work afterward.
+Much of my research probes how well ML defenses hold up, so AI safety comes first — especially for open-source models, where anyone can alter the weights. As these models near frontier capability in areas like cyber offense, I want to assess the risks before release and build safeguards that survive afterward.
 
-I’ve also been drawn back toward the intersection of AI and biology. Having once used formal methods to reason about gene regulatory networks, I’m excited by how today’s models are reshaping the life sciences, and I’d love to put my ML and systems background to work on problems in that space.
+I’m also drawn back to AI and biology. In a previous life I took a brief detour into systems biology, using ideas from formal verification to study gene regulatory networks and synthesize cell-fate determination models of C. elegans earthworm, and I’ve hoped to return to questions like those ever since. I’d love to apply my ML and systems background as today’s models reshape the life sciences.
 
 I’m open to other areas, too. For me, a lot comes down to the day-to-day work and who I get to do it with.
 
